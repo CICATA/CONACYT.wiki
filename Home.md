@@ -22,6 +22,7 @@ Copiar el archivo a la raíz del disco duro C
 ![](https://raw.githubusercontent.com/CICATA/CONACYT/master/5.png)
 
 6.- Escribir el comando `javaws launch.jnlp` y dar enter
+
 7.- Java pedirá permiso para ejecutar el programa de CONACYT, hacer click en “Run”
 
  
