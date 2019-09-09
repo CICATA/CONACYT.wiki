@@ -1,6 +1,6 @@
 Como firmar convenio de becas CONACYT en Windows
 
-1 .- Instalar Java SDK mas reciente desde https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
+1 .- Instalar Java SDK mas reciente desde https://www.oracle.com/technetwork/java/javase/downloads/index.html
 
 
 2.- En el sistema MIIC de CONACYT (https://miic.conacyt.mx/becas/index.html) en la sección Formalización->Solicitudes hacer click en el lápiz para editar y entrar a la sección de firmar convenio
